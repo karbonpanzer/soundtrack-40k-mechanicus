@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+	<SongDef>
+			<clipPath>Binary_Signal</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Caestus_Metalican</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Children_of_the_Omnissiah</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Dance_of_the_Cryptek</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Immortal_Machine</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Lost_Civilizations</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Millennial_Rage</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Noosphere</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Overlord</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Treacherous</clipPath>
+			<volume>0.7</volume>
+		</SongDef>
+	<SongDef>
+			<clipPath>Warriors_of_Mars</clipPath>
+			<volume>0.7</volume>
+		</SongDef>		
+</Defs>
+

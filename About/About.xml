@@ -1,0 +1,37 @@
+<?xml version="1.0" ?>
+<ModMetaData>
+    
+    
+    <name>40K Mechanicus Soundtrack</name>
+    
+    
+    <description>This is for the people who want to have these tracks but don't want to use music expanded so this way they can still listen to the Omnissiah and keep their load order with one less mods.
+
+Tracks: Tracks:
+Warriors of Mars, Treacherous, Overlord, Noosphere, Millennial Rage, Lost Civilizations, Immortal Machine, Dance of the Cryptek, Caestus Metalican, Binary Signal, Children of the Omnissiah.
+    </description>
+    
+    
+    <author>karbonpanzer</author>
+    
+    
+    <packageId>kp.mechnicussoundtrack</packageId>
+    
+    
+    <supportedVersions>
+        
+        
+        <li>1.3</li>
+        
+        
+        <li>1.4</li>
+        
+        
+        <li>1.5</li>
+        		
+    
+        <li>1.6</li>
+    </supportedVersions>
+    
+
+</ModMetaData>
